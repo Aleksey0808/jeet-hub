@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "551649871223",
+    "project_id": "jeet-hub",
+    "storage_bucket": "jeet-hub.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:551649871223:android:dd89728579f27f619f8d72",
+        "android_client_info": {
+          "package_name": "com.jjjeethhubbb"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDnOn-oXeOysi304brxMZRhIvMq0aGi2CE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

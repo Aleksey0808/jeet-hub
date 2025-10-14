@@ -1,0 +1,98 @@
+{
+  "expo": {
+    "name": "Jeet Hub",
+    "slug": "jeethub",
+    "scheme": "jeethub",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/logoIos.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/logoIos.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "infoPlist": {
+          "NSPhotoLibraryUsageDescription": "This app requires access to your photo library to upload and display images.",
+          "NSPhotoLibraryAddUsageDescription": "This app requires permission to save images to your photo library.",
+          "NSCameraUsageDescription": "This app requires access to your camera to take photos.",
+          "NSLocationWhenInUseUsageDescription": "This app does not use location services, but third-party libraries like AppsFlyer or Firebase may request this permission to improve performance or functionality.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "This app does not access your location. Location permissions may be requested by integrated libraries (e.g., AppsFlyer) but are not used directly by this app.",
+        "SKAdNetworkItems": [
+          {
+            "SKAdNetworkIdentifier": "v9wttpbfk9.skadnetwork"
+          },
+          {
+            "SKAdNetworkIdentifier": "n38lu8286q.skadnetwork"
+          },
+          {
+            "SKAdNetworkIdentifier": "cstr6suwn9.skadnetwork"
+          },
+          {
+            "SKAdNetworkIdentifier": "eqhxz8m8av.skadnetwork"
+          }
+        ]
+      },
+      "bundleIdentifier": "com.peoplact",
+      "associatedDomains": [
+        "jeethub.onelink.me"
+      ]
+    },
+    "android": {
+      "workflow": "managed",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/logoIos.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.peoplact",
+      "permissions": [
+        "com.google.android.gms.permission.AD_ID",
+        "android.permission.CAMERA",
+        "android.permission.INTERNET",
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/logoIos.png"
+    },
+    "plugins": [
+      [
+        "expo-build-properties",
+        {
+          "ios": {
+            "useFrameworks": "static",
+            "deploymentTarget": "15.1",
+            "stripDebugSymbols": true,
+            "enableBitcode": false
+          },
+          "android": {
+            "enableProguardInReleaseBuilds": true
+          }
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "a7ef103b-4fa5-4430-8be9-4e3a44e99c5a",
+        "build": {
+          "experimental": {
+            "ios": {
+              "appExtensions": [
+              ]
+            }
+          }
+        }
+      }
+    },
+    "runtimeVersion": "1.0.0",
+    "updates": {
+      "requestHeaders": {
+        "expo-channel-name": "jeethub"
+      },
+      "url": "https://u.expo.dev/a7ef103b-4fa5-4430-8be9-4e3a44e99c5a"
+    }
+  }
+}
