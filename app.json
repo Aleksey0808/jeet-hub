@@ -36,7 +36,7 @@
           }
         ]
       },
-      "bundleIdentifier": "com.peoplact",
+      "bundleIdentifier": "com.geeht",
       "associatedDomains": [
         "jeethub.onelink.me"
       ]
@@ -47,7 +47,7 @@
         "foregroundImage": "./assets/logoIos.png",
         "backgroundColor": "#ffffff"
       },
-      "package": "com.peoplact",
+      "package": "com.geeht",
       "permissions": [
         "com.google.android.gms.permission.AD_ID",
         "android.permission.CAMERA",

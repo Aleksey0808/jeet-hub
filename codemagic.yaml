@@ -9,12 +9,12 @@ workflows:
     environment: 
       ios_signing:         
         distribution_type: app_store
-        bundle_identifier: com.peoplact
+        bundle_identifier: com.geeht
       vars:
         APP_STORE_APPLE_ID: "1ganttethylcanty78362@gmail.com"  
         APP_STORE_CONNECT_API_PRIVATE_KEY: "MIGTAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBHkwdwIBAQQg15lYgTInJuW8S/hY+mmu/h/VPldYy9c+pXkcBtTt4yigCgYIKoZIzj0DAQehRANCAATgDilUIF+QMj7KUT2t0zVA3Hbervua61MdpzkJ3JRr0H1evc8sSOq6/151Ajq1BqkG1y+d/ioQtGF09/h1oqWP"
         APP_STORE_CONNECT_API_KEY_ID: "GYS6XBP23Y"
-        BUNDLE_ID: "com.peoplact"
+        BUNDLE_ID: "com.geeht"
         XCODE_WORKSPACE: "JeetHub.xcworkspace"
         XCODE_SCHEME: "JeetHub"
       xcode: latest
